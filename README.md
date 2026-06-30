@@ -26,7 +26,7 @@ Proceder del mundo de los sistemas me aporta una ventaja única como desarrollad
 
 #### 🛒 [E-Commerce Full-Stack a Medida (TFG)](https://github.com/TU_USUARIO/TU_REPO_TFG)
 Migración integral de la plataforma de una marca de ropa desde un modelo SaaS (Shopify) hacia una infraestructura completamente propia y personalizada.
-* **Backend:** API REST robusta construida con **JavaScripy (Node.JS)**.
+* **Backend:** API REST robusta construida con **JavaScript (Node.JS)**.
 * **Frontend:** Interfaz de usuario dinámica, rápida y totalmente responsive desarrollada con **React**.
 * **Resultado:** Eliminación total de costes fijos por suscripciones externas y control absoluto de los datos e infraestructura.
 
