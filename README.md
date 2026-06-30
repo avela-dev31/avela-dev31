@@ -36,15 +36,6 @@ Migración integral de la plataforma de una marca de ropa desde un modelo SaaS (
 
 ---
 
-### 📊 Estadísticas de GitHub
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=avela-dev31&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" alt="Estadísticas de Antonio" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avela-dev31&layout=compact&theme=dark&hide_border=true" alt="Lenguajes más usados" height="150" />
-</p>
-
----
-
 ### 📬 Contacto & Conectividad
 
 ¿Buscas un perfil versátil que domine el código y entienda los sistemas? ¡Hablemos!
